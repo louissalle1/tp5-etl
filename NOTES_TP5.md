@@ -58,10 +58,4 @@ Tests : 25 passed.
 5. Vérifier sur le Hub : tag v1.0, Dataset Card (raisons de rejet, champ n_exclamations).
 6. Lien du dataset : https://huggingface.co/datasets/sallelo/amazon-beauty-clean (tag v1.0)
 
-## Texte pour la fiche de rendu (« Règles, feature et tests ajoutés ; remarques »)
-Règles : `date_hors_periode` (date < 1995 ou future) et `texte_sans_lettres` (texte sans aucune lettre).
-Feature : `n_exclamations` (nombre de « ! », signal d'intensité émotionnelle), ajoutée au schéma attendu.
-Contrôle qualité : `annees_valides` (années entre 1995 et l'année en cours), bloquant avant publication.
-Tests : 5 ajoutés (2 pour date_hors_periode, 1 pour texte_sans_lettres, 1 pour la feature, 1 pour le contrôle) — 24/24 au vert.
-Remarque : avec datasets ≥ 4, le chargement par script du dépôt Amazon-Reviews-2023 échoue ;
-l'extraction lit désormais directement le JSONL brut du dépôt en streaming.
+
