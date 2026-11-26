@@ -56,7 +56,7 @@ Tests : 25 passed.
    `$env:HF_TOKEN = "hf_..."`
    `python -m etl.run --category All_Beauty --hub-repo <user>/amazon-beauty-clean --tag v1.0`
 5. Vérifier sur le Hub : tag v1.0, Dataset Card (raisons de rejet, champ n_exclamations).
-6. Lien du dataset : ____________________
+6. Lien du dataset : https://huggingface.co/datasets/sallelo/amazon-beauty-clean (tag v1.0)
 
 ## Texte pour la fiche de rendu (« Règles, feature et tests ajoutés ; remarques »)
 Règles : `date_hors_periode` (date < 1995 ou future) et `texte_sans_lettres` (texte sans aucune lettre).
